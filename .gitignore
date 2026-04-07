@@ -1,0 +1,13 @@
+*.o
+*.d
+*.dSYM/
+qosign
+test_p0
+test_p1
+test_p2
+test_p3
+test_p4
+build/
+esp/build/
+sdkconfig
+sdkconfig.old
